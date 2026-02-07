@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Зал без травм</title>
+
+    <!-- Встроенный стиль -->
+    <style>
+        .welcome {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+    </style>
+
+    <!-- Внешний CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Внешний JS -->
+    <script src="js/script.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Зал без травм</h1>
+</header>
+
+<nav>
+    <a href="index.html">Главная</a>
+    <a href="#exercises">Упражнения</a>
+    <a href="https://ru.wikipedia.org/wiki/Силовой_тренинг" target="_blank">О тренировках</a>
+</nav>
+
+<main>
+    <div class="welcome">
+        <button class="button" onclick="askName()">Имя спортсмена</button>
+    </div>
+
+    <h2 id="exercises" class="section-title">Базовые упражнения</h2>
+
+    <div class="cards">
+        <div class="card" onclick="location.href='squat.html'">
+            <img src="images/squat.jpg">
+            <h3>Присед</h3>
+        </div>
+        <div class="card" onclick="location.href='bench.html'">
+            <img src="images/bench.jpg">
+            <h3>Жим</h3>
+        </div>
+        <div class="card" onclick="location.href='deadlift.html'">
+            <img src="images/deadlift.jpg">
+            <h3>Тяга</h3>
+        </div>
+        <div class="card" onclick="location.href='pullups.html'">
+            <img src="images/pullups.jpg">
+            <h3>Подтягивания</h3>
+        </div>
+        <div class="card" onclick="location.href='raises.html'">
+            <img src="images/raises.jpg">
+            <h3>Махи на плечи</h3>
+        </div>
+    </div>
+</main>
+
+</body>
+</html>
